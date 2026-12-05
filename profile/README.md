@@ -4,7 +4,7 @@
 
 Datarul brings technical metadata, business vocabulary, data lineage and data quality into a shared governance workspace. Explore data assets, understand their meaning and dependencies, and manage the quality of the data your teams use.
 
-[Website](https://datarul.com) · [Installation](https://github.com/datarul/install) · [Contact](mailto:info@datarul.com)
+[Website](https://datarul.com) · [Installation guide](https://github.com/datarul/install) · [Contact](mailto:info@datarul.com)
 
 ## Platform capabilities
 
@@ -19,12 +19,12 @@ Datarul brings technical metadata, business vocabulary, data lineage and data qu
 
 ## Getting started
 
-For platform installation, start with the [Datarul installer](https://github.com/datarul/install). It bootstraps the setup toolkit and guides environment configuration and deployment.
+For platform installation, start with the [Datarul installation guide](https://github.com/datarul/install). It covers host requirements, preparing the shared Linux installation directories, extracting the deployment toolkit from its container image, and toolkit upgrades.
 
-The installer obtains the deployment toolkit maintained in `datarul/setup`. Follow the installer documentation for environment settings, upgrades and shared Linux installation permissions.
+The deployment toolkit is delivered as a container image built from `datarul/setup`; no repository is cloned on the server.
 
 ## About this organization
 
-This GitHub organization hosts the Datarul platform and its supporting installation tools, documentation and engineering projects. Public repositories provide installation entry points; access to platform source repositories is managed separately.
+This GitHub organization hosts the Datarul platform and its supporting installation tools, documentation and engineering projects. Public repositories provide installation guidance; access to platform source repositories is managed separately.
 
 For product information or a deployment discussion, visit [datarul.com](https://datarul.com) or contact [info@datarul.com](mailto:info@datarul.com).
